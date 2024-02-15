@@ -1,4 +1,3 @@
-<p>참고 : 피그마 - 수위키 리디자인 , 노션 - QA 시트, <a href="https://github.com/woowacourse-teams/2023-votogether/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8"><a href="https://github.com/woowacourse-teams/2023-votogether/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8">https://github.com/woowacourse-teams/2023-votogether/wiki/기능-명세</a></a></p>
 
 | 도메인 | 기능 분류 | 개발 분류 | 내용 | 비고 |
 | --- | --- | --- | --- | --- |
@@ -124,3 +123,6 @@
 | 클라이언트 앱 버전 | 전반 | 정책 | 클라이언트 앱(안드로이드, ios) 버전을 다룬다. 버전 정보의 생성, 수정, 삭제는 관리자  에 의해 이뤄진다. |  |
 |  |  | 정책 | 클라이언트 앱의 강제 업데이트를 유도하려는 목적의 api이다. |  |
 |  | 클라이언트 앱 버전 조회 | 로직 | 단순 조회 |  |
+
+
+<p>참고 : 피그마 - 수위키 리디자인 , 노션 - QA 시트, <a href="https://github.com/woowacourse-teams/2023-votogether/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8"><a href="https://github.com/woowacourse-teams/2023-votogether/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8">https://github.com/woowacourse-teams/2023-votogether/wiki/기능-명세</a></a></p>
